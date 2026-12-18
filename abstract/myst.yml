@@ -49,13 +49,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: slides
       url: presentation/SAGEEP2023_Jorge.pdf
-      static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
+site:
+  template: article-theme
   # domains: []
